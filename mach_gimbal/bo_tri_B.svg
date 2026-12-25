@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1130 900" font-family="Arial" >
+<rect width="1130" height="900" fill="#fff"/>
+<g transform="translate(50,60)"><rect width="792" height="792" fill="#f4f6f4" stroke="#222" stroke-width="2"/>
+<circle cx="60.500000" cy="60.500000" r="35.200000" fill="#fff" stroke="#222"/><circle cx="60.500000" cy="60.500000" r="70.400000" fill="none" stroke="#aaa" stroke-dasharray="4"/>
+<circle cx="60.500000" cy="731.500000" r="35.200000" fill="#fff" stroke="#222"/><circle cx="60.500000" cy="731.500000" r="70.400000" fill="none" stroke="#aaa" stroke-dasharray="4"/>
+<circle cx="731.500000" cy="60.500000" r="35.200000" fill="#fff" stroke="#222"/><circle cx="731.500000" cy="60.500000" r="70.400000" fill="none" stroke="#aaa" stroke-dasharray="4"/>
+<circle cx="731.500000" cy="731.500000" r="35.200000" fill="#fff" stroke="#222"/><circle cx="731.500000" cy="731.500000" r="70.400000" fill="none" stroke="#aaa" stroke-dasharray="4"/>
+<rect x="104.500000" y="260.150000" width="127.600000" height="71.500000" fill="#fbd3d3" stroke="#e15759" stroke-dasharray="5"/><text x="168.300000" y="299.900000" font-size="13" text-anchor="middle" fill="#a33">via nhiệt U2</text>
+<rect x="332.200000" y="260.150000" width="127.600000" height="71.500000" fill="#fbd3d3" stroke="#e15759" stroke-dasharray="5"/><text x="396.000000" y="299.900000" font-size="13" text-anchor="middle" fill="#a33">via nhiệt U3</text>
+<rect x="559.900000" y="260.150000" width="127.600000" height="71.500000" fill="#fbd3d3" stroke="#e15759" stroke-dasharray="5"/><text x="623.700000" y="299.900000" font-size="13" text-anchor="middle" fill="#a33">via nhiệt U4</text>
+<rect x="189.310000" y="0.110000" width="173.580000" height="146.300000" rx="2" fill="#4e79a7" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
+<g transform="translate(276.100000,73.260000)"><text font-size="15" text-anchor="middle" y="-2.000000" fill="#fff" font-weight="bold">J6</text><text font-size="11.5" text-anchor="middle" y="13" fill="#fff">ENC PITCH</text></g>
+<rect x="364.210000" y="0.110000" width="239.580000" height="146.300000" rx="2" fill="#4e79a7" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
+<g transform="translate(484.000000,73.260000)"><text font-size="15" text-anchor="middle" y="-2.000000" fill="#fff" font-weight="bold">J8</text><text font-size="11.5" text-anchor="middle" y="13" fill="#fff">IMU</text></g>
+<rect x="0.110000" y="336.710000" width="146.300000" height="173.580000" rx="2" fill="#4e79a7" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
+<g transform="translate(73.260000,423.500000)"><text font-size="15" text-anchor="middle" y="-2.000000" fill="#fff" font-weight="bold">J5</text><text font-size="11.5" text-anchor="middle" y="13" fill="#fff">ENC ROLL</text></g>
+<rect x="645.590000" y="336.710000" width="146.300000" height="173.580000" rx="2" fill="#4e79a7" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
+<g transform="translate(718.740000,423.500000)"><text font-size="15" text-anchor="middle" y="-2.000000" fill="#fff" font-weight="bold">J7</text><text font-size="11.5" text-anchor="middle" y="13" fill="#fff">ENC YAW</text></g>
+<rect x="732.710000" y="153.010000" width="52.580000" height="103.180000" rx="2" fill="#e15759" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
+<g transform="translate(759.000000,204.600000) rotate(-90)"><text font-size="10.5" text-anchor="middle" y="4.000000" fill="#fff" font-weight="bold">C2</text></g>
+<rect x="638.110000" y="153.010000" width="92.180000" height="76.780000" rx="2" fill="#e15759" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
+<g transform="translate(684.200000,191.400000)"><text font-size="15" text-anchor="middle" y="-2.000000" fill="#fff" font-weight="bold">U8</text><text font-size="11.5" text-anchor="middle" y="13" fill="#fff">LMR16006X</text></g>
+<rect x="580.910000" y="151.910000" width="52.580000" height="105.380000" rx="2" fill="#e15759" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
+<g transform="translate(607.200000,204.600000) rotate(-90)"><text font-size="10.5" text-anchor="middle" y="4.000000" fill="#fff" font-weight="bold">D2</text></g>
+<rect x="474.210000" y="153.010000" width="103.180000" height="100.980000" rx="2" fill="#e15759" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
+<g transform="translate(525.800000,203.500000)"><text font-size="15" text-anchor="middle" y="-2.000000" fill="#fff" font-weight="bold">L1</text><text font-size="11.5" text-anchor="middle" y="13" fill="#fff">22uH</text></g>
+<rect x="425.150000" y="154.110000" width="45.100000" height="76.780000" rx="2" fill="#e15759" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
+<g transform="translate(447.700000,192.500000) rotate(-90)"><text font-size="10.5" text-anchor="middle" y="4.000000" fill="#fff" font-weight="bold">C3</text></g>
+<rect x="377.850000" y="154.110000" width="45.100000" height="76.780000" rx="2" fill="#e15759" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
+<g transform="translate(400.400000,192.500000) rotate(-90)"><text font-size="10.5" text-anchor="middle" y="4.000000" fill="#fff" font-weight="bold">C4</text></g>
+<rect x="641.190000" y="231.990000" width="42.020000" height="22.220000" rx="2" fill="#e15759" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
+<g transform="translate(662.200000,243.100000)"><text font-size="10.5" text-anchor="middle" y="4.000000" fill="#fff" font-weight="bold">C5</text></g>
+<rect x="685.850000" y="231.770000" width="42.900000" height="22.660000" rx="2" fill="#e15759" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
+<g transform="translate(707.300000,243.100000)"><text font-size="10.5" text-anchor="middle" y="4.000000" fill="#fff" font-weight="bold">R5</text></g>
+<rect x="695.750000" y="259.270000" width="42.900000" height="22.660000" rx="2" fill="#e15759" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
+<g transform="translate(717.200000,270.600000)"><text font-size="10.5" text-anchor="middle" y="4.000000" fill="#fff" font-weight="bold">R6</text></g>
+<rect x="279.510000" y="153.010000" width="92.180000" height="76.780000" rx="2" fill="#f28e2b" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
+<g transform="translate(325.600000,191.400000)"><text font-size="15" text-anchor="middle" y="-2.000000" fill="#fff" font-weight="bold">U9</text><text font-size="11.5" text-anchor="middle" y="13" fill="#fff">AP2112K-3.3</text></g>
+<rect x="242.550000" y="153.450000" width="34.100000" height="67.100000" rx="2" fill="#f28e2b" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
+<g transform="translate(259.600000,187.000000) rotate(-90)"><text font-size="10.5" text-anchor="middle" y="4.000000" fill="#fff" font-weight="bold">C6</text></g>
+<rect x="205.150000" y="153.450000" width="34.100000" height="67.100000" rx="2" fill="#f28e2b" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
+<g transform="translate(222.200000,187.000000) rotate(-90)"><text font-size="10.5" text-anchor="middle" y="4.000000" fill="#fff" font-weight="bold">C7</text></g>
+<rect x="98.010000" y="147.510000" width="103.180000" height="56.980000" rx="2" fill="#f28e2b" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
+<g transform="translate(149.600000,176.000000)"><text font-size="10.5" text-anchor="middle" y="4.000000" fill="#fff" font-weight="bold">JP1</text></g>
+<rect x="247.610000" y="483.010000" width="296.780000" height="296.780000" rx="2" fill="#59a14f" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
+<g transform="translate(396.000000,631.400000)"><text font-size="15" text-anchor="middle" y="-2.000000" fill="#fff" font-weight="bold">U1</text><text font-size="11.5" text-anchor="middle" y="13" fill="#fff">STM32F405RGT6</text></g>
+<rect x="156.310000" y="621.610000" width="78.980000" height="94.380000" rx="2" fill="#59a14f" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
+<g transform="translate(195.800000,668.800000)"><text font-size="15" text-anchor="middle" y="-2.000000" fill="#fff" font-weight="bold">Y1</text><text font-size="11.5" text-anchor="middle" y="13" fill="#fff">8MHz</text></g>
+<rect x="174.790000" y="593.890000" width="42.020000" height="22.220000" rx="2" fill="#59a14f" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
+<g transform="translate(195.800000,605.000000)"><text font-size="10.5" text-anchor="middle" y="4.000000" fill="#fff" font-weight="bold">C8</text></g>
+<rect x="174.790000" y="723.690000" width="42.020000" height="22.220000" rx="2" fill="#59a14f" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
+<g transform="translate(195.800000,734.800000)"><text font-size="10.5" text-anchor="middle" y="4.000000" fill="#fff" font-weight="bold">C9</text></g>
+<rect x="174.790000" y="746.130000" width="42.020000" height="22.220000" rx="2" fill="#59a14f" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
+<g transform="translate(195.800000,757.240000)"><text font-size="10.5" text-anchor="middle" y="4.000000" fill="#fff" font-weight="bold">C10</text></g>
+<rect x="203.390000" y="768.570000" width="42.020000" height="22.220000" rx="2" fill="#59a14f" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
+<g transform="translate(224.400000,779.680000)"><text font-size="10.5" text-anchor="middle" y="4.000000" fill="#fff" font-weight="bold">C11</text></g>
+<rect x="278.190000" y="459.690000" width="42.020000" height="22.220000" rx="2" fill="#59a14f" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
+<g transform="translate(299.200000,470.800000)"><text font-size="10.5" text-anchor="middle" y="4.000000" fill="#fff" font-weight="bold">C12</text></g>
+<rect x="482.790000" y="459.690000" width="42.020000" height="22.220000" rx="2" fill="#59a14f" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
+<g transform="translate(503.800000,470.800000)"><text font-size="10.5" text-anchor="middle" y="4.000000" fill="#fff" font-weight="bold">C13</text></g>
+<rect x="463.650000" y="422.950000" width="67.100000" height="34.100000" rx="2" fill="#59a14f" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
+<g transform="translate(497.200000,440.000000)"><text font-size="10.5" text-anchor="middle" y="4.000000" fill="#fff" font-weight="bold">C14</text></g>
+<rect x="547.250000" y="678.150000" width="67.100000" height="34.100000" rx="2" fill="#59a14f" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
+<g transform="translate(580.800000,695.200000)"><text font-size="10.5" text-anchor="middle" y="4.000000" fill="#fff" font-weight="bold">C15</text></g>
+<rect x="548.790000" y="714.890000" width="42.020000" height="22.220000" rx="2" fill="#59a14f" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
+<g transform="translate(569.800000,726.000000)"><text font-size="10.5" text-anchor="middle" y="4.000000" fill="#fff" font-weight="bold">C16</text></g>
+<rect x="547.250000" y="739.750000" width="67.100000" height="34.100000" rx="2" fill="#59a14f" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
+<g transform="translate(580.800000,756.800000)"><text font-size="10.5" text-anchor="middle" y="4.000000" fill="#fff" font-weight="bold">C17</text></g>
+<rect x="166.650000" y="510.950000" width="67.100000" height="34.100000" rx="2" fill="#59a14f" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
+<g transform="translate(200.200000,528.000000)"><text font-size="10.5" text-anchor="middle" y="4.000000" fill="#fff" font-weight="bold">FB1</text></g>
+<rect x="190.190000" y="546.590000" width="42.020000" height="22.220000" rx="2" fill="#59a14f" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
+<g transform="translate(211.200000,557.700000)"><text font-size="10.5" text-anchor="middle" y="4.000000" fill="#fff" font-weight="bold">C18</text></g>
+<rect x="190.190000" y="570.790000" width="42.020000" height="22.220000" rx="2" fill="#59a14f" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
+<g transform="translate(211.200000,581.900000)"><text font-size="10.5" text-anchor="middle" y="4.000000" fill="#fff" font-weight="bold">C19</text></g>
+<rect x="124.190000" y="570.790000" width="42.020000" height="22.220000" rx="2" fill="#59a14f" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
+<g transform="translate(145.200000,581.900000)"><text font-size="10.5" text-anchor="middle" y="4.000000" fill="#fff" font-weight="bold">C20</text></g>
+<rect x="101.750000" y="606.870000" width="42.900000" height="22.660000" rx="2" fill="#59a14f" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
+<g transform="translate(123.200000,618.200000)"><text font-size="10.5" text-anchor="middle" y="4.000000" fill="#fff" font-weight="bold">R7</text></g>
+<rect x="11.550000" y="521.070000" width="42.900000" height="22.660000" rx="2" fill="#b07aa1" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
+<g transform="translate(33.000000,532.400000)"><text font-size="10.5" text-anchor="middle" y="4.000000" fill="#fff" font-weight="bold">R8</text></g>
+<rect x="57.750000" y="521.070000" width="42.900000" height="22.660000" rx="2" fill="#b07aa1" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
+<g transform="translate(79.200000,532.400000)"><text font-size="10.5" text-anchor="middle" y="4.000000" fill="#fff" font-weight="bold">R9</text></g>
+<rect x="104.390000" y="521.290000" width="42.020000" height="22.220000" rx="2" fill="#b07aa1" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
+<g transform="translate(125.400000,532.400000)"><text font-size="10.5" text-anchor="middle" y="4.000000" fill="#fff" font-weight="bold">C21</text></g>
+<rect x="11.550000" y="547.470000" width="42.900000" height="22.660000" rx="2" fill="#b07aa1" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
+<g transform="translate(33.000000,558.800000)"><text font-size="10.5" text-anchor="middle" y="4.000000" fill="#fff" font-weight="bold">R10</text></g>
+<rect x="58.190000" y="547.690000" width="42.020000" height="22.220000" rx="2" fill="#b07aa1" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
+<g transform="translate(79.200000,558.800000)"><text font-size="10.5" text-anchor="middle" y="4.000000" fill="#fff" font-weight="bold">C22</text></g>
+<rect x="11.550000" y="572.769978" width="42.900000" height="22.660000" rx="2" fill="#b07aa1" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
+<g transform="translate(33.000000,584.099978)"><text font-size="10.5" text-anchor="middle" y="4.000000" fill="#fff" font-weight="bold">R11</text></g>
+<rect x="58.190000" y="572.989978" width="42.020000" height="22.220000" rx="2" fill="#b07aa1" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
+<g transform="translate(79.200000,584.099978)"><text font-size="10.5" text-anchor="middle" y="4.000000" fill="#fff" font-weight="bold">C23</text></g>
+<rect x="11.550000" y="598.070000" width="42.900000" height="22.660000" rx="2" fill="#b07aa1" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
+<g transform="translate(33.000000,609.400000)"><text font-size="10.5" text-anchor="middle" y="4.000000" fill="#fff" font-weight="bold">R12</text></g>
+<rect x="58.190000" y="598.290000" width="42.020000" height="22.220000" rx="2" fill="#b07aa1" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
+<g transform="translate(79.200000,609.400000)"><text font-size="10.5" text-anchor="middle" y="4.000000" fill="#fff" font-weight="bold">C24</text></g>
+<rect x="11.550000" y="623.370000" width="42.900000" height="22.660000" rx="2" fill="#b07aa1" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
+<g transform="translate(33.000000,634.700000)"><text font-size="10.5" text-anchor="middle" y="4.000000" fill="#fff" font-weight="bold">R13</text></g>
+<rect x="167.750000" y="347.270000" width="42.900000" height="22.660000" rx="2" fill="#9c755f" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
+<g transform="translate(189.200000,358.600000)"><text font-size="10.5" text-anchor="middle" y="4.000000" fill="#fff" font-weight="bold">R14</text></g>
+<rect x="219.450000" y="347.270000" width="42.900000" height="22.660000" rx="2" fill="#9c755f" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
+<g transform="translate(240.900000,358.600000)"><text font-size="10.5" text-anchor="middle" y="4.000000" fill="#fff" font-weight="bold">R15</text></g>
+<rect x="271.150000" y="347.270000" width="42.900000" height="22.660000" rx="2" fill="#9c755f" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
+<g transform="translate(292.600000,358.600000)"><text font-size="10.5" text-anchor="middle" y="4.000000" fill="#fff" font-weight="bold">R16</text></g>
+<rect x="322.850000" y="347.270000" width="42.900000" height="22.660000" rx="2" fill="#9c755f" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
+<g transform="translate(344.300000,358.600000)"><text font-size="10.5" text-anchor="middle" y="4.000000" fill="#fff" font-weight="bold">R17</text></g>
+<rect x="374.550000" y="347.270000" width="42.900000" height="22.660000" rx="2" fill="#9c755f" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
+<g transform="translate(396.000000,358.600000)"><text font-size="10.5" text-anchor="middle" y="4.000000" fill="#fff" font-weight="bold">R18</text></g>
+<rect x="426.250000" y="347.270000" width="42.900000" height="22.660000" rx="2" fill="#9c755f" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
+<g transform="translate(447.700000,358.600000)"><text font-size="10.5" text-anchor="middle" y="4.000000" fill="#fff" font-weight="bold">R19</text></g>
+<rect x="477.950000" y="347.270000" width="42.900000" height="22.660000" rx="2" fill="#9c755f" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
+<g transform="translate(499.400000,358.600000)"><text font-size="10.5" text-anchor="middle" y="4.000000" fill="#fff" font-weight="bold">R20</text></g>
+<rect x="529.649978" y="347.270000" width="42.900000" height="22.660000" rx="2" fill="#9c755f" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
+<g transform="translate(551.099978,358.600000)"><text font-size="10.5" text-anchor="middle" y="4.000000" fill="#fff" font-weight="bold">R21</text></g>
+<rect x="167.750000" y="373.670000" width="42.900000" height="22.660000" rx="2" fill="#9c755f" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
+<g transform="translate(189.200000,385.000000)"><text font-size="10.5" text-anchor="middle" y="4.000000" fill="#fff" font-weight="bold">R22</text></g>
+<rect x="219.450000" y="373.670000" width="42.900000" height="22.660000" rx="2" fill="#9c755f" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
+<g transform="translate(240.900000,385.000000)"><text font-size="10.5" text-anchor="middle" y="4.000000" fill="#fff" font-weight="bold">R23</text></g>
+<rect x="271.150000" y="373.670000" width="42.900000" height="22.660000" rx="2" fill="#9c755f" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
+<g transform="translate(292.600000,385.000000)"><text font-size="10.5" text-anchor="middle" y="4.000000" fill="#fff" font-weight="bold">R24</text></g>
+<rect x="322.850000" y="373.670000" width="42.900000" height="22.660000" rx="2" fill="#9c755f" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
+<g transform="translate(344.300000,385.000000)"><text font-size="10.5" text-anchor="middle" y="4.000000" fill="#fff" font-weight="bold">R25</text></g>
+<rect x="374.550000" y="373.670000" width="42.900000" height="22.660000" rx="2" fill="#9c755f" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
+<g transform="translate(396.000000,385.000000)"><text font-size="10.5" text-anchor="middle" y="4.000000" fill="#fff" font-weight="bold">R26</text></g>
+<rect x="426.250000" y="373.670000" width="42.900000" height="22.660000" rx="2" fill="#9c755f" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
+<g transform="translate(447.700000,385.000000)"><text font-size="10.5" text-anchor="middle" y="4.000000" fill="#fff" font-weight="bold">R27</text></g>
+<rect x="477.950000" y="373.670000" width="42.900000" height="22.660000" rx="2" fill="#9c755f" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
+<g transform="translate(499.400000,385.000000)"><text font-size="10.5" text-anchor="middle" y="4.000000" fill="#fff" font-weight="bold">R28</text></g>
+<rect x="529.649978" y="373.670000" width="42.900000" height="22.660000" rx="2" fill="#9c755f" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
+<g transform="translate(551.099978,385.000000)"><text font-size="10.5" text-anchor="middle" y="4.000000" fill="#fff" font-weight="bold">R29</text></g>
+<rect x="563.750000" y="617.870000" width="42.900000" height="22.660000" rx="2" fill="#9c755f" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
+<g transform="translate(585.200000,629.200000)"><text font-size="10.5" text-anchor="middle" y="4.000000" fill="#fff" font-weight="bold">R30</text></g>
+<rect x="611.050000" y="617.870000" width="42.900000" height="22.660000" rx="2" fill="#9c755f" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
+<g transform="translate(632.500000,629.200000)"><text font-size="10.5" text-anchor="middle" y="4.000000" fill="#fff" font-weight="bold">R31</text></g>
+<rect x="563.750000" y="643.170000" width="42.900000" height="22.660000" rx="2" fill="#9c755f" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
+<g transform="translate(585.200000,654.500000)"><text font-size="10.5" text-anchor="middle" y="4.000000" fill="#fff" font-weight="bold">R32</text></g>
+<rect x="611.050000" y="643.170000" width="42.900000" height="22.660000" rx="2" fill="#9c755f" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
+<g transform="translate(632.500000,654.500000)"><text font-size="10.5" text-anchor="middle" y="4.000000" fill="#fff" font-weight="bold">R33</text></g>
+<rect x="549.010000" y="516.010000" width="45.980000" height="45.980000" rx="2" fill="#76b7b2" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
+<g transform="translate(572.000000,539.000000)"><text font-size="10.5" text-anchor="middle" y="4.000000" fill="#fff" font-weight="bold">TP1</text></g>
+<rect x="595.650000" y="516.010000" width="45.980000" height="45.980000" rx="2" fill="#76b7b2" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
+<g transform="translate(618.640000,539.000000)"><text font-size="10.5" text-anchor="middle" y="4.000000" fill="#fff" font-weight="bold">TP2</text></g>
+<rect x="642.290000" y="516.010000" width="45.980000" height="45.980000" rx="2" fill="#76b7b2" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
+<g transform="translate(665.280000,539.000000)"><text font-size="10.5" text-anchor="middle" y="4.000000" fill="#fff" font-weight="bold">TP3</text></g>
+<rect x="688.930000" y="516.010000" width="45.980000" height="45.980000" rx="2" fill="#76b7b2" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
+<g transform="translate(711.920000,539.000000)"><text font-size="10.5" text-anchor="middle" y="4.000000" fill="#fff" font-weight="bold">TP4</text></g>
+<rect x="735.570000" y="516.010000" width="45.980000" height="45.980000" rx="2" fill="#76b7b2" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
+<g transform="translate(758.560000,539.000000)"><text font-size="10.5" text-anchor="middle" y="4.000000" fill="#fff" font-weight="bold">TP5</text></g>
+<rect x="549.010000" y="563.310000" width="45.980000" height="45.980000" rx="2" fill="#76b7b2" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
+<g transform="translate(572.000000,586.300000)"><text font-size="10.5" text-anchor="middle" y="4.000000" fill="#fff" font-weight="bold">TP6</text></g>
+<rect x="595.650000" y="563.310000" width="45.980000" height="45.980000" rx="2" fill="#76b7b2" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
+<g transform="translate(618.640000,586.300000)"><text font-size="10.5" text-anchor="middle" y="4.000000" fill="#fff" font-weight="bold">TP7</text></g>
+</g><text x="446" y="28" font-size="17" text-anchor="middle" font-weight="bold">MẶT B – hướng lên khay (vẽ kiểu nhìn xuyên bo, cùng tọa độ với mặt F)</text><text x="446" y="50" font-size="14" text-anchor="middle">▲ cạnh trước = mũi drone (y = 0)</text>
+<text x="446" y="880" font-size="14" text-anchor="middle">bo 36 × 36 mm, lỗ M3 cách 30,5 mm; mỗi ô là courtyard của footprint</text>
+<rect x="870" y="80" width="22" height="22" fill="#4e79a7"/><text x="900" y="97" font-size="15">B1. Cổng encoder, IMU</text>
+<rect x="870" y="116" width="22" height="22" fill="#e15759"/><text x="900" y="133" font-size="15">B2. Buck 5 V</text>
+<rect x="870" y="152" width="22" height="22" fill="#f28e2b"/><text x="900" y="169" font-size="15">B3. LDO 3,3 V, jumper</text>
+<rect x="870" y="188" width="22" height="22" fill="#59a14f"/><text x="900" y="205" font-size="15">B4. STM32F405 + thạch anh</text>
+<rect x="870" y="224" width="22" height="22" fill="#b07aa1"/><text x="900" y="241" font-size="15">B5. Lọc ADC</text>
+<rect x="870" y="260" width="22" height="22" fill="#9c755f"/><text x="900" y="277" font-size="15">B6. Trở kéo / nối tiếp</text>
+<rect x="870" y="296" width="22" height="22" fill="#76b7b2"/><text x="900" y="313" font-size="15">B7. Pad SWD, USB</text>
+</svg>
