@@ -8,11 +8,12 @@ Moi thay doi ve tay ben trong cum GIMBAL_* se mat khi chay lai.
 He truc: X = phai, Y = truoc (mui), Z = len. z = 0 la mat duoi Bottom Plate. Don vi: mm.
 """
 import math
+import os
 import adsk.core
 import adsk.fusion
 
 PREFIX = 'GIMBAL_'
-STL = 'C:/Users/ADMIN/Desktop/uet/drone_gimbal/STL/'
+STL = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'STL').replace('\\', '/') + '/'
 MOTOR_STEP = STL + 'ML2204B 2204-260kv.step'    # goc = mat duoi stator; +z la phia stator, day ra huong -y
 ENC_STEP = STL + 'AS5600_magnetic_encoder.step'  # goc = mat linh kien, tam chip; +z la phia chip
 CAM_STEP = STL + 'raspberry-pi-camera-module-v3-2.snapshot.4/Camera Moudule 3 v8.step'  # goc o tam ong kinh, +z ra truoc, -y la dau CSI

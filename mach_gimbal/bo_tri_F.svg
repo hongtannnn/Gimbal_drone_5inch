@@ -5,8 +5,12 @@
 <circle cx="60.500000" cy="731.500000" r="35.200000" fill="#fff" stroke="#222"/><circle cx="60.500000" cy="731.500000" r="70.400000" fill="none" stroke="#aaa" stroke-dasharray="4"/>
 <circle cx="731.500000" cy="60.500000" r="35.200000" fill="#fff" stroke="#222"/><circle cx="731.500000" cy="60.500000" r="70.400000" fill="none" stroke="#aaa" stroke-dasharray="4"/>
 <circle cx="731.500000" cy="731.500000" r="35.200000" fill="#fff" stroke="#222"/><circle cx="731.500000" cy="731.500000" r="70.400000" fill="none" stroke="#aaa" stroke-dasharray="4"/>
-<rect x="166.210000" y="0.110000" width="151.580000" height="146.300000" rx="2" fill="#4e79a7" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
-<g transform="translate(242.000000,73.260000)"><text font-size="15" text-anchor="middle" y="-2.000000" fill="#fff" font-weight="bold">J2</text><text font-size="11.5" text-anchor="middle" y="13" fill="#fff">MOTOR ROLL</text></g>
+<rect x="267.410000" y="11.110000" width="45.980000" height="78.980000" rx="2" fill="#4e79a7" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
+<g transform="translate(290.400000,50.600000) rotate(-90)"><text font-size="10.5" text-anchor="middle" y="4.000000" fill="#fff" font-weight="bold">J2A</text></g>
+<rect x="219.010000" y="11.110000" width="45.980000" height="78.980000" rx="2" fill="#4e79a7" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
+<g transform="translate(242.000000,50.600000) rotate(-90)"><text font-size="10.5" text-anchor="middle" y="4.000000" fill="#fff" font-weight="bold">J2B</text></g>
+<rect x="170.610000" y="11.110000" width="45.980000" height="78.980000" rx="2" fill="#4e79a7" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
+<g transform="translate(193.600000,50.600000) rotate(-90)"><text font-size="10.5" text-anchor="middle" y="4.000000" fill="#fff" font-weight="bold">J2C</text></g>
 <rect x="55.110000" y="210.210000" width="226.380000" height="171.380000" rx="2" fill="#e15759" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
 <g transform="translate(168.300000,295.900000)"><text font-size="15" text-anchor="middle" y="-2.000000" fill="#fff" font-weight="bold">U2</text><text font-size="11.5" text-anchor="middle" y="13" fill="#fff">DRV8313PWPR</text></g>
 <rect x="54.670000" y="150.150000" width="67.100000" height="34.100000" rx="2" fill="#e15759" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
@@ -27,8 +31,12 @@
 <g transform="translate(177.100000,455.400000)"><text font-size="10.5" text-anchor="middle" y="4.000000" fill="#fff" font-weight="bold">C106</text></g>
 <rect x="202.290000" y="444.290000" width="42.020000" height="22.220000" rx="2" fill="#f28e2b" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
 <g transform="translate(223.300000,455.400000)"><text font-size="10.5" text-anchor="middle" y="4.000000" fill="#fff" font-weight="bold">C107</text></g>
-<rect x="320.210000" y="0.110000" width="151.580000" height="146.300000" rx="2" fill="#4e79a7" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
-<g transform="translate(396.000000,73.260000)"><text font-size="15" text-anchor="middle" y="-2.000000" fill="#fff" font-weight="bold">J3</text><text font-size="11.5" text-anchor="middle" y="13" fill="#fff">MOTOR PITCH</text></g>
+<rect x="421.410000" y="11.110000" width="45.980000" height="78.980000" rx="2" fill="#4e79a7" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
+<g transform="translate(444.400000,50.600000) rotate(-90)"><text font-size="10.5" text-anchor="middle" y="4.000000" fill="#fff" font-weight="bold">J3A</text></g>
+<rect x="373.010000" y="11.110000" width="45.980000" height="78.980000" rx="2" fill="#4e79a7" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
+<g transform="translate(396.000000,50.600000) rotate(-90)"><text font-size="10.5" text-anchor="middle" y="4.000000" fill="#fff" font-weight="bold">J3B</text></g>
+<rect x="324.610000" y="11.110000" width="45.980000" height="78.980000" rx="2" fill="#4e79a7" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
+<g transform="translate(347.600000,50.600000) rotate(-90)"><text font-size="10.5" text-anchor="middle" y="4.000000" fill="#fff" font-weight="bold">J3C</text></g>
 <rect x="282.810000" y="210.210000" width="226.380000" height="171.380000" rx="2" fill="#e15759" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
 <g transform="translate(396.000000,295.900000)"><text font-size="15" text-anchor="middle" y="-2.000000" fill="#fff" font-weight="bold">U3</text><text font-size="11.5" text-anchor="middle" y="13" fill="#fff">DRV8313PWPR</text></g>
 <rect x="282.370000" y="150.150000" width="67.100000" height="34.100000" rx="2" fill="#e15759" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
@@ -49,8 +57,12 @@
 <g transform="translate(404.800000,455.400000)"><text font-size="10.5" text-anchor="middle" y="4.000000" fill="#fff" font-weight="bold">C206</text></g>
 <rect x="429.990000" y="444.290000" width="42.020000" height="22.220000" rx="2" fill="#f28e2b" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
 <g transform="translate(451.000000,455.400000)"><text font-size="10.5" text-anchor="middle" y="4.000000" fill="#fff" font-weight="bold">C207</text></g>
-<rect x="474.210000" y="0.110000" width="151.580000" height="146.300000" rx="2" fill="#4e79a7" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
-<g transform="translate(550.000000,73.260000)"><text font-size="15" text-anchor="middle" y="-2.000000" fill="#fff" font-weight="bold">J4</text><text font-size="11.5" text-anchor="middle" y="13" fill="#fff">MOTOR YAW</text></g>
+<rect x="575.410000" y="11.110000" width="45.980000" height="78.980000" rx="2" fill="#4e79a7" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
+<g transform="translate(598.400000,50.600000) rotate(-90)"><text font-size="10.5" text-anchor="middle" y="4.000000" fill="#fff" font-weight="bold">J4A</text></g>
+<rect x="527.010000" y="11.110000" width="45.980000" height="78.980000" rx="2" fill="#4e79a7" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
+<g transform="translate(550.000000,50.600000) rotate(-90)"><text font-size="10.5" text-anchor="middle" y="4.000000" fill="#fff" font-weight="bold">J4B</text></g>
+<rect x="478.610000" y="11.110000" width="45.980000" height="78.980000" rx="2" fill="#4e79a7" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
+<g transform="translate(501.600000,50.600000) rotate(-90)"><text font-size="10.5" text-anchor="middle" y="4.000000" fill="#fff" font-weight="bold">J4C</text></g>
 <rect x="510.510000" y="210.210000" width="226.380000" height="171.380000" rx="2" fill="#e15759" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
 <g transform="translate(623.700000,295.900000)"><text font-size="15" text-anchor="middle" y="-2.000000" fill="#fff" font-weight="bold">U4</text><text font-size="11.5" text-anchor="middle" y="13" fill="#fff">DRV8313PWPR</text></g>
 <rect x="510.070000" y="150.150000" width="67.100000" height="34.100000" rx="2" fill="#e15759" fill-opacity=".8" stroke="#333" stroke-width=".7"/>
@@ -109,7 +121,7 @@
 <g transform="translate(561.000000,718.740000)"><text font-size="15" text-anchor="middle" y="-2.000000" fill="#fff" font-weight="bold">J10</text><text font-size="11.5" text-anchor="middle" y="13" fill="#fff">UART PI</text></g>
 </g><text x="446" y="28" font-size="17" text-anchor="middle" font-weight="bold">MẶT F – hướng xuống đất (nhìn từ dưới lên)</text><text x="446" y="50" font-size="14" text-anchor="middle">▲ cạnh trước = mũi drone (y = 0)</text>
 <text x="446" y="880" font-size="14" text-anchor="middle">bo 36 × 36 mm, lỗ M3 cách 30,5 mm; mỗi ô là courtyard của footprint</text>
-<rect x="870" y="80" width="22" height="22" fill="#4e79a7"/><text x="900" y="97" font-size="15">F1. Cổng motor</text>
+<rect x="870" y="80" width="22" height="22" fill="#4e79a7"/><text x="900" y="97" font-size="15">F1. Pad hàn dây motor</text>
 <rect x="870" y="116" width="22" height="22" fill="#e15759"/><text x="900" y="133" font-size="15">F2. Driver DRV8313</text>
 <rect x="870" y="152" width="22" height="22" fill="#f28e2b"/><text x="900" y="169" font-size="15">F3. Đo dòng + tụ VM</text>
 <rect x="870" y="188" width="22" height="22" fill="#b07aa1"/><text x="900" y="205" font-size="15">F4. Nguồn vào, bảo vệ</text>

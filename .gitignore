@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+
+# KiCad: file cuc bo, sao luu
+.history/
+*.kicad_prl
+*-backups/
+*.lck
+fp-info-cache
+
+# STM32CubeIDE
+Debug/
+Release/
+
+# Blender: ban sao luu
+*.blend1
+video/anh/

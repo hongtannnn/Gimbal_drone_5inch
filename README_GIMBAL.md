@@ -25,17 +25,17 @@ Tính cho **1 gimbal hoàn chỉnh**. Raspberry Pi 4 đi mượn nên không tí
 
 | Khoản | Thấp (VND) | Cao (VND) |
 |---|---|---|
-| A. Motor, cảm biến, dây, vít (¥182–311) | 720.000 | 1.230.000 |
-| B. Linh kiện mạch gimbal (¥95–228) | 380.000 | 900.000 |
+| A. Motor, cảm biến, dây, vít (¥177–304) | 700.000 | 1.200.000 |
+| B. Linh kiện mạch gimbal (¥92–222) | 360.000 | 880.000 |
 | C. PCB và stencil (¥20–150) | 80.000 | 590.000 |
 | D. Ship Trung Quốc → Việt Nam, 1–1,5 kg [4] | 50.000 | 150.000 |
 | E. In 3D, khoảng 75 g chi tiết, tính 150 g vì có lần in hỏng | 150.000 | 220.000 |
-| Dự phòng 15% (hỏng, mua dư, phí thẻ) | 210.000 | 460.000 |
-| **Tổng 1 bộ gimbal, chưa có camera** | **1.580.000** | **3.560.000** |
+| Dự phòng 15% (hỏng, mua dư, phí thẻ) | 200.000 | 460.000 |
+| **Tổng 1 bộ gimbal, chưa có camera** | **1.540.000** | **3.500.000** |
 | F. Camera Module 3 bản thường, nếu không mượn được [5] | 950.000 | 950.000 |
-| **Tổng có camera** | **2.530.000** | **4.510.000** |
+| **Tổng có camera** | **2.490.000** | **4.450.000** |
 
-**Nên chuẩn bị khoảng 2.570.000 đ** (mức giữa, chưa có camera).
+**Nên chuẩn bị khoảng 2.520.000 đ** (mức giữa, chưa có camera).
 
 > Taobao không cho tra giá tự động, nên phần lớn là **khoảng ước tính**, chưa phải báo giá. Cột "Cơ sở giá" ghi rõ dòng nào có nguồn. Khi mua, ghi giá thật vào bảng rồi cộng lại.
 
@@ -49,10 +49,10 @@ Tính cho **1 gimbal hoàn chỉnh**. Raspberry Pi 4 đi mượn nên không tí
 | Bi cao su giảm chấn (gói) | 4 viên | `云台 减震球` | 5–10 | ước tính |
 | Vít M2, M2.5, M3 các cỡ | 1 bộ | `内六角螺丝套装 M2 M2.5 M3` | 15–25 | ước tính |
 | Dây silicone 28–30 AWG | 3–5 màu | `硅胶线 30AWG` | 10–20 | ước tính |
-| Cáp JST-SH 1,0 mm bấm sẵn 3P/4P/7P | 9 | `SH1.0 端子线 单头` | 15–25 | ước tính |
+| Cáp JST-SH 1,0 mm bấm sẵn 4P/7P | 6 | `SH1.0 端子线 单头` | 10–18 | ước tính |
 | Đầu XT30 | 1 cặp | `XT30 插头` | 5–8 | ước tính |
 | Cáp CSI 15 chân, 30 cm, loại mềm | 1 | `树莓派 摄像头 排线 15P 30cm` | 5–10 | ước tính |
-| **Cộng** | | | **182–311** | |
+| **Cộng** | | | **177–304** | |
 
 ### B. Linh kiện mạch gimbal (cho 1 bo)
 | Hạng mục | SL | Từ khóa tìm trên Taobao | Thành tiền (¥) | Cơ sở giá |
@@ -66,9 +66,9 @@ Tính cho **1 gimbal hoàn chỉnh**. Raspberry Pi 4 đi mượn nên không tí
 | SMAJ18A, B5819W, Zener 12 V | 1 bộ | tên từng mã | 2–4 | ước tính |
 | Cầu chì, tụ 100 µF, cuộn cảm 22 µH, thạch anh 8 MHz | mỗi loại 1 | xem mục 5 | 4–8 | ước tính |
 | Nút KMR221G, 3 LED 0603 | 1 bộ | `KMR221GLFS`, `0603 LED` | 2–4 | ước tính |
-| Đế JST-SH: 3P × 3, 4P × 5, 7P × 1 | 9 | `SM03B-SRSS-TB`, `SM04B…`, `SM07B…` | 9–18 | [2] |
+| Đế JST-SH: 4P × 5, 7P × 1 | 6 | `SM04B-SRSS-TB`, `SM07B-SRSS-TB` | 6–12 | [2] |
 | Tụ, trở 0402–1206 (mua theo dây) | 1 bộ | `0402 电阻包`, `0402 电容包` | 20–40 | ước tính |
-| **Cộng** | | | **95–228** | |
+| **Cộng** | | | **92–222** | |
 
 ### C. PCB
 | Hạng mục | SL | Từ khóa tìm trên Taobao | Thành tiền (¥) | Cơ sở giá |
@@ -120,7 +120,7 @@ Khoản này thêm khoảng 180.000–430.000 đ. Nó giúp thử motor và firm
 |---|---|---|
 | **F (Top)** | Xuống đất | Chỗ cao nhất là tụ C1 7,7 mm, chưa vượt quá đáy của MTF-01 |
 | **B (Bottom)** | Lên khay | Khe chỉ **4 mm**. Mọi linh kiện phải **thấp hơn 3,2 mm** |
-| Cạnh trước | Phía gimbal | Thoáng, dành cho cáp motor, IMU, encoder |
+| Cạnh trước | Phía gimbal | Thoáng, dành cho dây motor, cáp IMU, encoder |
 | Cạnh trái, phải | | Thoáng |
 | **Cạnh sau** | Phía MTF-01 | Thành khay chỉ cách bo **2,5 mm**. **Không đặt đầu cắm ở mặt B cạnh này** |
 
@@ -186,6 +186,30 @@ Số chân theo gói LQFP-64, đã đối chiếu với symbol `MCU_ST_STM32F4:S
 - Chân PWM nằm ở phía bo hướng về driver, nên dây ngắn và ít cắt nhau.
 - PWM đề xuất: center-aligned **25 kHz**, có 1680 mức với TIM3/TIM5 (84 MHz) và 3360 mức với TIM8 (168 MHz). DRV8313 nhận tới 250 kHz.
 
+### 4.1 Cấu hình CubeMX
+
+Đã cấu hình sẵn trong [gimbal_5inch_mcu.ioc](gimbal_5inch_mcu/gimbal_5inch_mcu.ioc), kèm code khởi tạo. Tên chân trong code trùng bảng trên, ví dụ `ROLL_EN`, `IMU_CS`.
+
+| Khối | Cấu hình |
+|---|---|
+| Clock | HSE 8 MHz → **168 MHz**; APB1 42 MHz, APB2 84 MHz |
+| TIM5, TIM3, TIM8 | PWM 25 kHz, center-aligned; ARR = 1680, 1680, 3360; duty ban đầu 0 |
+| TIM6 | Ngắt **2 kHz** cho vòng điều khiển |
+| I2C1, I2C2, I2C3 | 400 kHz, có ngắt |
+| SPI2 | Mode 3, **1,31 MHz** vì dây IMU dài, có DMA |
+| ADC1 | Quét liên tục 5 kênh bằng DMA vòng, thứ tự: dòng ROLL, PITCH, YAW, VBAT, NTC |
+| USART1 (FC) | 115200, DMA thu và phát |
+| UART4 (Pi) | 460800, DMA thu, phát bằng ngắt |
+| GPIO | EN, nSLEEP, LED mức thấp lúc khởi động; CS mức cao |
+
+Ưu tiên ngắt: IMU (1) → encoder (2) → vòng điều khiển (3) → UART (6) → ADC (8).
+
+- **Duty của YAW có thang gấp đôi** (0–3360), vì TIM8 chạy 168 MHz còn hai timer kia chạy 84 MHz.
+- **Bộ đệm ADC nên dài 5 × 64 mẫu.** Một lượt quét chỉ mất khoảng 16 µs, đệm quá ngắn sẽ gây ngắt dồn dập.
+- PA4 và PC4 dùng chung đường ngắt số 4, nên nFAULT được **đọc trong vòng 2 kHz**, không dùng ngắt.
+- Code sinh ra **mới chỉ khởi tạo ngoại vi**, chưa có FOC, chưa đọc cảm biến.
+- Khi viết code, chỉ viết giữa `USER CODE BEGIN` và `USER CODE END`, nếu không CubeMX sẽ xóa khi sinh lại.
+
 ---
 
 ## 5. Linh kiện chi tiết và đóng gói
@@ -246,8 +270,8 @@ Kích thước là **courtyard** của footprint, tức vùng chiếm chỗ (mm)
 |---|---|---|---|
 | F1 | Cầu chì **3 A**, 63 V, 1206 | `Fuse:Fuse_1206_3216Metric` | 4,7 × 2,4 |
 | J1A, J1B | Pad hàn dây 20 AWG | `Connector_Wire:SolderWirePad_1x01_SMD_2x4mm` | 2,6 × 4,6 |
-| J2–J4 | JST **SM03B-SRSS-TB** | `Connector_JST:JST_SH_SM03B-SRSS-TB_1x03-1MP_P1.00mm_Horizontal` | 6,9 × 6,7 |
-| J5–J7, J9, J10 | JST **SM04B-SRSS-TB** | `…SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal` | 7,9 × 6,7 |
+| J2A–C, J3A–C, J4A–C | **Pad hàn** dây motor 1,5 × 3 mm, 3 pad mỗi motor | `Connector_Wire:SolderWirePad_1x01_SMD_1.5x3mm` | 2,0 × 3,5 mỗi pad |
+| J5–J7, J9, J10 | JST **SM04B-SRSS-TB** | `Connector_JST:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal` | 7,9 × 6,7 |
 | J8 | JST **SM07B-SRSS-TB** | `…SM07B-SRSS-TB_1x07-1MP_P1.00mm_Horizontal` | 10,9 × 6,7 |
 | SW1 | Nút **KMR221G** | `Button_Switch_SMD:SW_Push_1P1T_NO_CK_KMR2` | 5,7 × 3,7 |
 | LD1–LD3 | LED 0603 lục, lam, đỏ | `LED_SMD:LED_0603_1608Metric` | 3,1 × 1,6 |
@@ -286,7 +310,7 @@ Kích thước là **courtyard** của footprint, tức vùng chiếm chỗ (mm)
 ### 6.3 Đo dòng và điện áp
 - INA180A1: chân 3 (IN+) nối phía PGND, chân 4 (IN−) nối phía GND của RSx, chân 5 lên 3V3, chân 2 GND, chân 1 ra ADC.
 - **I = Vadc / 2** (0,1 Ω × 20 lần), đo được tới khoảng 1,6 A.
-- Đây là **dòng tổng của driver**, dùng để bảo vệ quá dòng, không phải dòng từng pha. Firmware chạy FOC kiểu điều khiển điện áp.
+- Đây là **dòng tổng của driver**, dạng xung theo PWM, bằng 0 khi cả 3 pha cùng mức. Firmware lấy giá trị **lớn nhất** trong một khoảng ngắn để bảo vệ quá dòng. Không dùng nó làm dòng từng pha. Firmware chạy FOC kiểu điều khiển điện áp.
 - **VBAT = Vadc × 6,56**, đo được tới 21,6 V.
 
 ### 6.4 Buck 5 V và LDO
@@ -306,21 +330,32 @@ Kích thước là **courtyard** của footprint, tức vùng chiếm chỗ (mm)
 
 | Cổng | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
 |---|---|---|---|---|---|---|---|
-| J2, J3, J4 (motor ROLL, PITCH, YAW) | OUT1 | OUT2 | OUT3 | | | | |
 | J5, J6, J7 (encoder ROLL, PITCH, YAW) | 3V3 | GND | SDA | SCL | | | |
 | J8 (IMU) | VIMU | GND | SCK | MISO | MOSI | CS | INT |
 | J9 (FC), J10 (Pi) | **để trống** | GND | TX | RX | | | |
 
-- **Chỉ cổng motor dùng loại 3 chân**, nên không thể cắm nhầm motor vào cảm biến.
+**Motor hàn thẳng vào pad**, không qua đầu cắm:
+
+| Motor | Pad A | Pad B | Pad C |
+|---|---|---|---|
+| ROLL (U2) | J2A = OUT1 | J2B = OUT2 | J2C = OUT3 |
+| PITCH (U3) | J3A = OUT1 | J3B = OUT2 | J3C = OUT3 |
+| YAW (U4) | J4A = OUT1 | J4B = OUT2 | J4C = OUT3 |
+
+- Nhìn từ mặt F, pad A nằm **bên phải**, đúng thứ tự chân OUT của driver nên ba đường không cắt nhau.
+- In chữ **R, P, Y** cạnh từng nhóm pad trên silkscreen.
+- Hàn xong, chấm keo giữ dây ngay sau pad để rung không làm bong pad.
+- Chừa một vòng dây chùng, đủ để tháo bo ra mà không phải khò dây.
 - UART nối chéo: TX của bo sang RX bên kia. Chân 1 để trống để 5 V của Pi và FC không đẩy ngược vào bo.
 - Thứ tự dây motor sai chỉ làm quay ngược, sửa bằng phần mềm.
-- JST-SH chịu khoảng 1 A mỗi chân, đủ cho motor 0,6 A. Loại này không có khóa, nên **chấm keo nóng** khi bay.
+- **Hai loại cổng 4 chân giống nhau:** encoder và UART. In tên rõ trên bo để không cắm nhầm.
+- JST-SH không có khóa, nên **chấm keo nóng** khi bay.
 
 ---
 
 ## 8. Phân vùng và bố trí linh kiện
 
-Bố trí này đã được **xếp thử bằng footprint thật**: 122 linh kiện, không chồng nhau, không chạm vùng ốc M3. Mặt F dùng khoảng 74 % diện tích, mặt B khoảng 58 %. Phần đi dây thì **chưa thử**.
+Bố trí này đã được **xếp thử bằng footprint thật**: 128 linh kiện, không chồng nhau, không chạm vùng ốc M3. Mặt F dùng khoảng 68 % diện tích, mặt B khoảng 58 %. Phần đi dây thì **chưa thử**.
 
 **Gốc tọa độ** là góc trên trái khi nhìn mặt F. x sang phải, y xuống dưới, đơn vị mm. Cạnh y = 0 là **mũi drone**. Tọa độ mặt B dùng cùng hệ trục, giống cách KiCad hiển thị.
 
@@ -329,8 +364,8 @@ Bố trí này đã được **xếp thử bằng footprint thật**: 122 linh k
 
 | Vùng | y (mm) | Nội dung |
 |---|---|---|
-| F1 | 0–6,7 | 3 cổng motor, sát cạnh trước |
-| F2 | 6,8–17,5 | 3 DRV8313, chân ra motor quay về phía cổng, chân điều khiển quay về phía MCU |
+| F1 | 0,5–4,1 | 9 pad hàn dây motor, sát cạnh trước. Khoảng y 4,1–6,8 để trống cho đường OUT |
+| F2 | 6,8–17,5 | 3 DRV8313, chân ra motor quay về phía pad, chân điều khiển quay về phía MCU |
 | F3 | 17,7–21,2 | INA180, tụ 10 µF |
 | F4 | 21,4–36, bên trái | Pad pin, cầu chì, Q1, TVS, C1 |
 | F5 | 21–29,5, giữa | LED, nút BOOT, NTC. Nhìn và bấm được từ dưới drone |
@@ -357,7 +392,9 @@ Pad SWD nằm phía khay nên khó chạm tới khi đã lắp. Hãy **hàn sẵ
 
 | Ref | Giá trị | Footprint KiCad | x | y | Vùng |
 |---|---|---|---|---|---|
-| J2 | MOTOR ROLL | `JST_SH_SM03B-SRSS-TB_1x03-1MP_P1.00mm_Horizontal` | 11 | 3,33 | F1 |
+| J2A | ROLL 1 | `SolderWirePad_1x01_SMD_1.5x3mm` | 13,2 | 2,3 | F1 |
+| J2B | ROLL 2 | `SolderWirePad_1x01_SMD_1.5x3mm` | 11 | 2,3 | F1 |
+| J2C | ROLL 3 | `SolderWirePad_1x01_SMD_1.5x3mm` | 8,8 | 2,3 | F1 |
 | U2 | DRV8313PWPR | `HTSSOP-28-1EP_4.4x9.7mm_P0.65mm_EP2.85x5.4mm_ThermalVias` | 7,65 | 13,45 | F2 |
 | C101 | 100n 50V | `C_0603_1608Metric` | 4,01 | 7,6 | F2 |
 | RS1 | 0R1 1% | `R_0805_2012Metric` | 7,29 | 7,95 | F2 |
@@ -368,7 +405,9 @@ Pad SWD nằm phía khay nên khó chạm tới khi đã lắp. Hãy **hàn sẵ
 | C105 | 10u 50V | `C_1206_3216Metric` | 9,35 | 18,95 | F3 |
 | C106 | 470n 16V | `C_0402_1005Metric` | 8,05 | 20,7 | F3 |
 | C107 | 100n 16V | `C_0402_1005Metric` | 10,15 | 20,7 | F3 |
-| J3 | MOTOR PITCH | `JST_SH_SM03B-SRSS-TB_1x03-1MP_P1.00mm_Horizontal` | 18 | 3,33 | F1 |
+| J3A | PITCH 1 | `SolderWirePad_1x01_SMD_1.5x3mm` | 20,2 | 2,3 | F1 |
+| J3B | PITCH 2 | `SolderWirePad_1x01_SMD_1.5x3mm` | 18 | 2,3 | F1 |
+| J3C | PITCH 3 | `SolderWirePad_1x01_SMD_1.5x3mm` | 15,8 | 2,3 | F1 |
 | U3 | DRV8313PWPR | `HTSSOP-28-1EP_4.4x9.7mm_P0.65mm_EP2.85x5.4mm_ThermalVias` | 18 | 13,45 | F2 |
 | C201 | 100n 50V | `C_0603_1608Metric` | 14,36 | 7,6 | F2 |
 | RS2 | 0R1 1% | `R_0805_2012Metric` | 17,64 | 7,95 | F2 |
@@ -379,7 +418,9 @@ Pad SWD nằm phía khay nên khó chạm tới khi đã lắp. Hãy **hàn sẵ
 | C205 | 10u 50V | `C_1206_3216Metric` | 19,7 | 18,95 | F3 |
 | C206 | 470n 16V | `C_0402_1005Metric` | 18,4 | 20,7 | F3 |
 | C207 | 100n 16V | `C_0402_1005Metric` | 20,5 | 20,7 | F3 |
-| J4 | MOTOR YAW | `JST_SH_SM03B-SRSS-TB_1x03-1MP_P1.00mm_Horizontal` | 25 | 3,33 | F1 |
+| J4A | YAW 1 | `SolderWirePad_1x01_SMD_1.5x3mm` | 27,2 | 2,3 | F1 |
+| J4B | YAW 2 | `SolderWirePad_1x01_SMD_1.5x3mm` | 25 | 2,3 | F1 |
+| J4C | YAW 3 | `SolderWirePad_1x01_SMD_1.5x3mm` | 22,8 | 2,3 | F1 |
 | U4 | DRV8313PWPR | `HTSSOP-28-1EP_4.4x9.7mm_P0.65mm_EP2.85x5.4mm_ThermalVias` | 28,35 | 13,45 | F2 |
 | C301 | 100n 50V | `C_0603_1608Metric` | 24,71 | 7,6 | F2 |
 | RS3 | 0R1 1% | `R_0805_2012Metric` | 27,99 | 7,95 | F2 |
@@ -536,14 +577,14 @@ Pad SWD nằm phía khay nên khó chạm tới khi đã lắp. Hãy **hàn sẵ
 
 ## 11. Hàn và chạy lần đầu
 
-**Thứ tự hàn:** mặt B trước (quét kem hàn, khò), rồi mặt F. DRV8313 có pad nhiệt dưới bụng, phải dùng kem hàn và khò nhiệt. Đầu JST, C1 và dây pin hàn tay sau cùng.
+**Thứ tự hàn:** mặt B trước (quét kem hàn, khò), rồi mặt F. DRV8313 có pad nhiệt dưới bụng, phải dùng kem hàn và khò nhiệt. Đầu JST, C1, dây pin hàn tay sau cùng. Dây motor chỉ hàn sau khi xong bước 5 bên dưới.
 
-1. Chưa cắm motor. Đo điện trở VM–GND, 5V–GND, 3V3–GND, không được chập.
+1. Chưa hàn motor. Đo điện trở VM–GND, 5V–GND, 3V3–GND, không được chập.
 2. Cấp **12 V, giới hạn 0,1 A** từ nguồn phòng lab. Đo 5 V và 3,3 V. **Chưa cắm IMU và encoder** cho tới khi hai mức này đúng.
 3. Nạp chương trình nháy LED qua SWD.
 4. Đọc lần lượt 3 encoder rồi IMU.
 5. Bật nSLEEP, kiểm tra nFAULT ở mức cao.
-6. Cắm **1 motor**, giới hạn 0,5 A, quay vòng hở với điện áp thấp (khoảng 2 V).
+6. Hàn **1 motor**, giới hạn 0,5 A, quay vòng hở với điện áp thấp (khoảng 2 V).
 7. Chạy vòng kín từng trục rồi mới chạy cả 3.
 
 ---

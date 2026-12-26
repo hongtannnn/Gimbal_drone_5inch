@@ -20,7 +20,8 @@ def add(z, side, ref, val, fp, x, y, rot=0): P.append((ref, val, fp, x, y, rot, 
 # ---------------- MAT F (huong xuong dat): cong suat
 for k, (name, x) in enumerate((('ROLL', 7.65), ('PITCH', 18.0), ('YAW', 28.35))):
     n = k + 1
-    add('F1', 'F', 'J%d' % (n + 1), 'MOTOR ' + name, SH % (3, 3), 11.0 + 7 * k, 3.33, 'top')
+    for m in range(3):                                       # pad han day motor, 1.5 x 3 mm
+        add('F1', 'F', 'J%d%s' % (n + 1, 'ABC'[m]), '%s %d' % (name, m + 1), 'Connector_Wire:SolderWirePad_1x01_SMD_1.5x3mm', 11.0 + 7 * k + 2.2 * (1 - m), 2.3)
     add('F2', 'F', 'U%d' % (n + 1), 'DRV8313PWPR', 'Package_SO:HTSSOP-28-1EP_4.4x9.7mm_P0.65mm_EP2.85x5.4mm_ThermalVias', x, 13.45, 'drv')
     add('F2', 'F', 'C%d01' % n, '100n 50V', C6, x - 3.64, 7.6)
     add('F2', 'F', 'RS%d' % n, '0R1 1%', 'Resistor_SMD:R_0805_2012Metric', x - 0.36, 7.95)
@@ -107,7 +108,7 @@ for i, v in enumerate(('USB_DM', 'USB_DP')):
 HOLES = [(a, b) for a in (2.75, 33.25) for b in (2.75, 33.25)]
 COL = dict(F1='#4e79a7', F2='#e15759', F3='#f28e2b', F4='#b07aa1', F5='#59a14f', F6='#76b7b2',
            B1='#4e79a7', B2='#e15759', B3='#f28e2b', B4='#59a14f', B5='#b07aa1', B6='#9c755f', B7='#76b7b2')
-NAME = dict(F1='Cổng motor', F2='Driver DRV8313', F3='Đo dòng + tụ VM', F4='Nguồn vào, bảo vệ', F5='LED, nút BOOT, NTC', F6='UART FC / Pi',
+NAME = dict(F1='Pad hàn dây motor', F2='Driver DRV8313', F3='Đo dòng + tụ VM', F4='Nguồn vào, bảo vệ', F5='LED, nút BOOT, NTC', F6='UART FC / Pi',
             B1='Cổng encoder, IMU', B2='Buck 5 V', B3='LDO 3,3 V, jumper', B4='STM32F405 + thạch anh', B5='Lọc ADC', B6='Trở kéo / nối tiếp', B7='Pad SWD, USB')
 
 def main():
